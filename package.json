@@ -1,0 +1,32 @@
+{
+  "name": "atividadeavaliativappi_04",
+  "version": "1.0.0",
+  "description": "Quarta atividade de Programação para Internet - Cookies e Sessão",
+  "keywords": [
+    "NodeJS",
+    "JavaScript",
+    "HTTP",
+    "Express",
+    "Cookies",
+    "Session"
+  ],
+  "homepage": "https://github.com/Dimitri-Stocker/atividadeAvaliativaPPI_04#readme",
+  "bugs": {
+    "url": "https://github.com/Dimitri-Stocker/atividadeAvaliativaPPI_04/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dimitri-Stocker/atividadeAvaliativaPPI_04.git"
+  },
+  "license": "ISC",
+  "author": "Dimi Stocker",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
